@@ -5,7 +5,7 @@
 <link>https://kupliauskas.github.io/Morning-Brief</link>
 <description>Private daily briefing</description>
 <language>en-gb</language>
-<lastBuildDate>Thu, 17 Dec 2026 10:42:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:12:20 +0000</lastBuildDate>
 <itunes:explicit>false</itunes:explicit>
 <itunes:owner><itunes:name>Adolfas</itunes:name><itunes:email>kupliauskas@gmail.com</itunes:email></itunes:owner>
 <item>
@@ -3311,6 +3311,13 @@
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="false">c724094f5362afa6427250fe1b3fdcb97fdb8dd1</guid>
 <enclosure url="https://kupliauskas.github.io/Morning-Brief/episodes/2026-12-17-morning-brief.mp3" length="0" type="audio/mpeg"/>
+</item>
+<item>
+<title>Morning Brief — 2026-12-18</title>
+<description>Morning Brief — 2026-12-18</description>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="false">1f19339fbcd44702de3c2f2021acb927906fc5f0</guid>
+<enclosure url="https://kupliauskas.github.io/Morning-Brief/episodes/2026-12-18-morning-brief.mp3" length="0" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
